@@ -1,0 +1,8 @@
+{
+  "name": "GradeMaster",
+  "description": "A professional Student Grade Calculator with dynamic subject input, real-time results, and percentage/letter grade calculation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
